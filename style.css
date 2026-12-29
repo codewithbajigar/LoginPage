@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#d71b4a,#3d4758);
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    
+}
+
+.login-box{
+    width:350px;
+    padding:40px;
+    border-radius:20px;
+    background:rgba(238, 236, 236, 0.15);
+    backdrop-filter:blur(12px);
+    color:white;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    background-color: #3604689a;
+}
+
+.login-box h2{
+    margin-bottom:10px;
+}
+
+.login-box p{
+    margin-bottom:20px;
+    opacity:0.9;
+}
+
+.input-group{
+    margin-bottom:20px;
+    position:relative;
+}
+
+.input-group input{
+    width:100%;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:rgba(255,255,255,0.2);
+    color:white;
+    font-size:16px;
+}
+
+.input-group input::placeholder{
+    color:#eee;
+}
+
+.password-group span{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    text-transform: capitalize;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:green;
+    
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#fa0303;
+    transform:translateY(-2px);
+    color: #fff;
+}
+
+.signup-text{
+    margin-top:18px;
+}
+
+.signup-text a{
+    color:rgba(26, 1, 5, 0.993);
+    font-weight:bold;
+    text-decoration:none;
+    box-shadow:0px 0px 0px #6a11cb;
+}
+.signup-text:hover{
+    color: rgba(235, 243, 10, 0.597);
+    
+}
+.forgetpass{
+    margin-top: 15px;
+    color: #c8f906;
+    text-transform: capitalize;
+}
+.forgetpass:hover{
+    color: #fa0303;
+    cursor: pointer;
+}
+
+#message{
+    margin-top:25px;
+    font-weight:bold;
+}
+
+@media(max-width:400px){
+    .login-box{
+        width:100%;
+        padding:30px;
+    }
+}
+@media(min-width:400px){
+    .login-box{
+        width:400px;
+        padding:30px;
+    }
+}
